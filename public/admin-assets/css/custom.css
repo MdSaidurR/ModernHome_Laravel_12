@@ -1,0 +1,132 @@
+
+
+
+
+
+
+
+.w-4 {
+    width: 1rem;
+}
+.h-4 {
+    height: 1rem;
+}
+
+.w-6 {
+    width: 1.5rem;
+}
+.h-6 {
+    height: 1.5rem;
+}
+
+.dropzone {
+    background: white;
+    border-radius: 5px;
+    border: 1px dashed rgb(0, 135, 247);
+    border-image: none;
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+.form-control {
+    border: 1px dashed rgb(0, 135, 247) !important;
+}
+
+.btn-default {
+    border: 1px dashed rgb(0, 135, 247) !important;
+}
+
+.input-group-text {
+    border: 1px dashed rgb(0, 135, 247) !important;
+}
+
+table tr td:last-child a {
+    margin-right: 8px;
+    font-size: 12px;
+}
+
+.topTitle {
+    font-family: "raleway", sans-serif;
+    font-weight: bold;
+    color: #000000;
+    font-size: 22px;
+    margin-bottom: 15px;
+    margin-top: 15px;
+}
+
+.subTitle {
+    font-family: "raleway", sans-serif;
+    font-weight: 700;
+    color: #555d50;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.listTitle {
+    font-style: oblique;
+}
+.container {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    padding-top: 56.25%; /* 16:9 Aspect Ratio */
+    margin-bottom: 50px;
+}
+
+.responsive-iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+
+.newDescription {
+    font-family: "raleway", sans-serif;
+    font-weight: bold;
+    color: #000000;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.tf-color-1 {
+    color: red;
+}
+
+.list-icon-function {
+    display: -webkit-box;
+    display: -moz-box;
+    display: -ms-flexbox;
+    display: -webkit-flex;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 20px;
+  }
+  .list-icon-function .item {
+    font-size: 20px;
+    cursor: pointer;
+  }
+  .list-icon-function .item.eye {
+    color: #2377FC;
+  }
+  .list-icon-function .item.edit {
+    color: #22C55E;
+  }
+  .list-icon-function .item.trash {
+    color: #FF5200;
+  }
+
+
+  #galUpload img {
+    width: 100px;      /* বা max-width ব্যবহার করতে পারো */
+    height: auto;
+    margin: 5px;
+    border-radius: 8px;
+    object-fit: cover;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
